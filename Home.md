@@ -10,13 +10,13 @@ Here are additional details:
 (c) There are five categories of applications and 5 admin roles for each category. Here are the details:
 
 #       Category    Role           Links                   Access                                                                                                                
-========================================================================================
 1.      Global      ADMIN          All Global links      {Manage User Accounts, Assign Roles, Help Desk}                                                                        
-2.      Finance     FINANCE_ADMIN  All Global links + All Finance Category links    {Finance Reports, Accounts Payable, Accounts Receivables, Tax}                                        
-3.            Sales                      SALES_ADMIN                  All Global links + All Sales Category links                                 {Sales Reports, Sales Leads, Sales Demo}
-4.            HR                          HR_ADMIN                         All Global links + All HR Category links                                     {New Hire, On-boarding, Benefits, Payroll, Terminations, HR Reports}
-5.            Engineering        ENGG_ADMIN                  All Global links + All Engineering Category links                   {Application Monitoring, Tech Support, App Development, App Admin, Release Management}
-
+2.      Finance     FINANCE_ADMIN  All Global links + All Finance Category links {Finance Reports, Accounts Payable, Accounts Receivables, Tax}                                        
+3.      Sales       SALES_ADMIN    All Global links + All Sales Category links   {Sales Reports, Sales Leads, Sales Demo}
+4.      HR          HR_ADMIN       All Global links + All HR Category links     {New Hire, On-boarding, Benefits, Payroll, Terminations, HR Reports}
+5.      Engineering ENGG_ADMIN     All Global links + All Engineering Category links {Application Monitoring, Tech Support, App Development, App Admin, Release Management}
+6.      Super Admin  SuperAdmin    All Global links  {Manage User Accounts, Assign Roles, Help Desk} 
+7.      Basic        Basic         NO LINKS
 (d) The links redirect users to the admin application that is not developed by you. You are only providing links to the portal and redirect users to appropriate applications.
 
 
