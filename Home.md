@@ -5,9 +5,9 @@ You have been asked to build an admin portal that will allow your company intern
 
 Here are additional details:
 
-(a) Admin portal is accessible only on company network to only company employees that have one of the "ADMIN" roles. 
-(b) Access to the links is role based i.e. only authenticated internal employees with "ADMIN" role are able to access the portal and what links you can access once on the portal is determined based on what other roles you have. So, same link will not be visible to other admin who doesn't have appropriate role to access the link.
-(c) There are five categories of applications and 5 admin roles for each category. Here are the details:
+##(a) Admin portal is accessible only on company network to only company employees that have one of the "ADMIN" roles. 
+##(b) Access to the links is role based i.e. only authenticated internal employees with "ADMIN" role are able to access the portal and what links you can access once on the portal is determined based on what other roles you have. So, same link will not be visible to other admin who doesn't have appropriate role to access the link.
+##(c) There are five categories of applications and 5 admin roles for each category. Here are the details:
 
 #       Category    Role           Links                   Access                                                                                                                
 1.      Global      ADMIN          All Global links      {Manage User Accounts, Assign Roles, Help Desk}                                                                        
